@@ -1,0 +1,41 @@
+# Live Smooth quota output (regenerated periodically by Sync-AntigravitySmooth.ps1)
+antigravity-smooth.json
+antigravity-smooth*.json
+
+# Atomic write temporary files ($OutputPath.$PID.$guid.tmp)
+*.tmp
+
+# Automated test scratch directories & test runner reports
+.tmp-test/
+testResults*.xml
+coverage*.xml
+
+# Logs & diagnostics
+*.log
+
+# Machine-local overrides & secrets
+.env
+.env.*
+!.env.example
+*.local.json
+*.local.ps1
+.gemini/settings.local.json
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# Windows & OS metadata
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
